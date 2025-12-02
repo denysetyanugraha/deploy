@@ -1,0 +1,26 @@
+{
+    "name": "Deny Setya Nugraha",
+    "tagline": "Composer | Performer | Baroque & Classical Music Enthusiast",
+
+    "about": "Saya penyanyi dan komposer yang berfokus pada repertoire Baroque dan Neo-Classical. Menjunjung tinggi gaya Italia dan Jerman, dramatis, dan juga virtuoso. Portfolio ini dibuat untuk tugas Implementasi dan Pengujian Perangkat Lunak sekaligus wadah kecil untuk menunjukkan passion saya dalam bidang musik.",
+
+    "email": "udennugraha4566@gmail.com",
+
+    "repertoire": [
+        "Aria for Senesino",
+        "Aria for Amorevoli",
+        "Early and late Baroque repertoire",
+        "Eksplorasi karakter: Leango (Hasse: L'Eroe Cinese, 1753), Solimano (Hasse: Solimano, 1753), Alessandro (Handel: Poro, re dell'indie, 1731), Amasi (Hasse: La Nitteti, 1759), Grimoaldo (Handel: Rodelinda, regina di Longobardi, 1725)"
+    ],
+
+    "highlight": [
+        {
+            "title": "Perdona L’Affetto — Hasse: L'Eroe Cinese",
+            "desc": "Aria yang penuh emosi dan menuntut kontrol napas yang konsisten. Salah satu pengalaman paling berkesan karena ditampilkan pada perdana ketika sekolah menggabungkan teatrikal mmusik."
+        },
+        {
+            "title": "Stille amare — Handel",
+            "desc": "Tantangan teknis ekstrem yang nguji kontrol falsetto, passaggio, dan stamina. Ditampilkan saat minggu Art Fest kecil-kecilan SMP."
+        }
+    ]
+}
